@@ -1,0 +1,29 @@
+<script>
+
+    function greetInEnglish(name) {
+        console.log("Hello, " + name + "!!");
+    }
+
+    function greetInSpanish(name) {
+        console.log("¡Hola!  " + name + "!!");
+    }
+
+    function greet(greetingFunction, name) {
+        greetingFunction(name);
+    };
+
+</script>
+
+<form>
+    <input type="text" id="nameInput" placeholder="Enter your name" />
+    <button type="button" onclick="greet(greetInEnglish,  document.getElementById('nameInput').value)">Greet in
+        English</button>
+    <button type="button" onclick="greet(greetInSpanish, document.getElementById('nameInput').value)">Greet in
+        Spanish</button>
+</form>
+
+
+
+<script>
+
+</script>
