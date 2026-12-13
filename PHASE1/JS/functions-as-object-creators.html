@@ -1,0 +1,30 @@
+<script>
+// approach -1 
+    function createPerson(n, a) {
+        return {
+            name: n,
+            age: a
+        };
+    }
+
+    let person1 = createPerson("Alice", 30);
+    let person2 = createPerson("Bob", 25);
+
+    console.log(person1);
+    console.log(person2);
+</script>
+
+
+<script>
+// approach -2 
+    function makePerson(n, a) {
+       this.name = n;
+        this.age = a;
+    }
+
+    let person01 = new makePerson("Alice", 30);
+    let person02 = new makePerson("Bob", 25);
+
+    console.log(person01);
+    console.log(person02);
+</script>
