@@ -1,0 +1,43 @@
+<script>
+
+    //Traditional function
+    function sum(a, b) {
+        return a + b;
+    }
+
+    let result = sum(10, 20);
+    console.log(`Result: ${result}`); // 30
+
+
+    // Modern ES6 arrow function
+    let sum1 = (a, b) => {
+        return a + b;
+    }
+
+    let result1 = sum1(10, 20); // returns 30
+    console.log(`Result1: ${result1}`); // 30
+
+</script>
+
+<script>
+    // Benefits of Arrow Functions
+
+    // 1. Concise Syntax
+    let multiply = (a, b) => a * b;
+
+    let result2 = multiply(5, 4); // returns 20
+    console.log(`Result2: ${result2}`); // 20
+
+    // 2. Lexical 'this' Binding
+    function Person(name) {
+        this.name = name;
+
+        this.sayHello = () =>
+            console.log(`Hello, my name is ${this.name}`);
+
+    }
+
+    let person = new Person("Alice");
+    person.sayHello(); // Hello, my name is Alice
+
+</script>
