@@ -1,42 +1,61 @@
 <html>
 
 
+<head>
+    <script>
+        let bankBalance = 1000;
 
-<script>
-    let bankBalance = 1000;
+        {
+            let x = 5;
+            //.....
+            console.log("x =" + x); //answer will be 1
+        }
+        //console.log("x =" + x); //iNVALID
 
-    {
-        let x = 5;
-//.....
-        console.log("x =" + x); //answer will be 1
-    }
-    console.log("x =" + x); //answer will be 1
+    </script>
 
-</script>
+    <script>
 
-<script>
+        var x1 = 10;
+        var y1 = 100;
+        var z1 = x1 + y1;
 
-    var x1 = 10;
-    var y1 = 100;
-    var z1 = x1 + y1;
-
-    console.log("z1 = " + z1);
-
-
-    c1 = 1000;
-    console.log("c1 = " + c1);
-
-</script>
+        console.log("z1 = " + z1);
 
 
-<script>
+        c1 = 1000;
+        console.log("c1 = " + c1);
 
-    function myFunction() {
-        var x2 = 20;
-        document.writeln("x1 = " + x1 + "<br>");
-        document.writeln("x2 = " + x2 + "<br>");
-    }
+    </script>
 
-</script>
+
+    <script>
+        let x3 = 10;
+        console.log("x3 = " + x3);
+
+        function myFunction() {
+            var x2 = 20;
+            document.writeln("x1 = " + x1 + "<br>");
+            document.writeln("x2 = " + x2 + "<br>");
+
+            let y3 = "hello";
+            console.log("y3 = " + y3); // valid
+
+            {
+                let z3 = "world";
+                console.log("z3 = " + z3); // valid 
+
+                console.log("y3 = " + y3); // valid
+            }
+            console.log("z3 = " + z3); // invalid 
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+</body>
 
 </html>
