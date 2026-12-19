@@ -1,0 +1,30 @@
+<script>
+    const person = { name: "Alex" };
+
+    function greet(greeting, timeOfDay) {
+        console.log(`${greeting}, ${this.name} , ${timeOfDay}!`);
+    }
+
+    greet.call(person, "Hello", "morning"); // Output: Hello, Alex, morning!
+
+    greet.apply(person, ["Hello", "morning"]); // Output: Hello, Alex, morning!
+
+</script>
+
+<script>
+    //Bind
+    const person1 = { name: "Bill" };
+    const person2 = { name: "Bala" };
+
+
+    const greetPerson1 = greet.bind(person1);
+
+    const greetPerson2 = greet.bind(person2);
+
+    greetPerson1("Hi", "good afternoon"); // Output: Hi, Bill, afternoon!
+    greetPerson1("Hello", "good evening"); // Output: Hello, Bill, evening!
+
+    greetPerson2("Hi", "good afternoon"); // Output: Hi, Bala, afternoon!
+    greetPerson2("Hello", "good evening"); // Output: Hello, Bala, evening!
+
+</script>
