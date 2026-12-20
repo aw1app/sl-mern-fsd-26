@@ -68,14 +68,15 @@ console.log("UNICODE CHARACTERS");
 let unicodeString = "Unicode: \u{1F604} \u{1F332} \u{4F60}";
 console.log("Unicode String:", unicodeString);
 
-document.write("Unicode String: " + unicodeString +  "<br/>");
+//document.write("Unicode String: " + unicodeString +  "<br/>");
+document.write(`Unicode String: ${unicodeString} <br/>`);
 </script>
 
 
 
 <script>
 // Regular Expressions (Regex)
-let regexPattern = /a[bcd]+/; // a followed by one or more of b, c, or d
+let regexPattern = /a[bcd]+/g; // a followed by one or more of b, c, or d
 
 let regexTestString = "abc5bcdabcdd";
 let regexResult = regexPattern.exec(regexTestString);
@@ -88,4 +89,23 @@ let dynamicPattern = new RegExp("[0-9]{3}", "g");
 let dynamicResult = "123-456-789".match(dynamicPattern);
 console.log("Dynamic RegExp Result:", dynamicResult);
 
+</script>
+
+
+<script>
+
+class Car {
+  constructor(make, model, year) {
+    this.make = make;
+    this.model = model;
+    this.year = year;
+  }
+
+  toString() {
+    return `${this.year} ${this.make} ${this.model}`;
+  }
+}
+
+const myCar = new Car("Toyota", "Camry", 2024);
+console.log(myCar.toString()); // Output: "2024 Toyota Camry"
 </script>
